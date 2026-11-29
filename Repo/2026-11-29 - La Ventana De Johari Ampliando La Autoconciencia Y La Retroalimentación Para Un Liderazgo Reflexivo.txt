@@ -1,0 +1,67 @@
+LA VENTANA DE JOHARI: AMPLIANDO LA AUTOCONCIENCIA Y LA RETROALIMENTACIÓN PARA UN LIDERAZGO REFLEXIVO
+
+Fecha: 2026-11-29 | Área: Liderazgo con enfoque reflexivo | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+1) CONCEPTO
+La Ventana de Johari es un modelo de comunicación interpersonal y autoconciencia desarrollado por los psicólogos Joseph Luft y Harry Ingham en 1955. Este marco conceptual divide la personalidad de un individuo en cuatro cuadrantes o "ventanas", representando diferentes grados de conocimiento sobre uno mismo y sobre los demás. Su propósito es mejorar la comprensión mutua dentro de un equipo, facilitando la comunicación abierta y la retroalimentación constructiva. Los cuatro cuadrantes son: el Área Abierta (conocida por uno mismo y por los demás), el Punto Ciego (conocida por los demás pero no por uno mismo), el Área Oculta o Fachada (conocida por uno mismo pero no por los demás) y el Área Desconocida (desconocida tanto por uno mismo como por los demás).
+
+-----------------------------------------------------------------------
+2) FÓRMULA / COMPONENTES / MECÁNICA
+El modelo de Johari no se basa en una fórmula numérica, sino en la interacción dinámica entre sus cuatro cuadrantes, que se modifican a través de dos procesos clave: la "exposición" (o auto-revelación) y la "retroalimentación".
+
+- Área Abierta (Arena): Incluye información sobre vos (actitudes, comportamientos, sentimientos, motivaciones) que vos conocés y que tu equipo también conoce. Cuanto más grande sea esta área, más efectiva será la comunicación y la confianza.
+- Punto Ciego (Blind Spot): Contiene información sobre vos que tu equipo conoce, pero vos no. Puede ser un hábito, un tic, una forma de comunicarte o un impacto no intencional de tus acciones.
+- Área Oculta o Fachada (Hidden Area/Facade): Comprende información que vos conocés sobre vos mismo, pero que decidís no compartir con tu equipo. Puede incluir sentimientos, miedos, secretos o habilidades no reveladas.
+- Área Desconocida (Unknown Area): Abarca aspectos de tu personalidad o potencial que ni vos ni tu equipo conocen. Pueden ser talentos latentes, reacciones inesperadas o traumas profundos.
+
+La mecánica de la Ventana de Johari se centra en la expansión del Área Abierta. Esto se logra de dos maneras:
+1.  Reduciendo el Área Oculta: A través de la "exposición" o auto-revelación, donde compartís información sobre vos mismo con tu equipo.
+2.  Reduciendo el Punto Ciego: A través de la "retroalimentación" (feedback) que recibís de tu equipo, que te permite tomar conciencia de aspectos que desconocías.
+
+Al expandir el Área Abierta, se fomenta una mayor autoconciencia, confianza y comprensión mutua, lo que es fundamental para un liderazgo reflexivo y efectivo.
+
+-----------------------------------------------------------------------
+3) APLICABILIDAD POR RAMO / CONTEXTO
+En una Gerencia de Seguros de Personas y Retiro, la Ventana de Johari es una herramienta poderosa para mejorar la dinámica de equipos técnicos (actuarial, suscripción, siniestros, legal, comercial).
+En Suscripción: Un líder puede usarla para ayudar a un suscriptor a entender cómo su estilo de comunicación (Punto Ciego) impacta en la relación con los productores o el área comercial, o para que el suscriptor revele (Área Oculta) sus preocupaciones sobre la complejidad de un nuevo producto de Vida con inversión, permitiendo al equipo abordarlas.
+En Siniestros: Un jefe de área puede facilitar que un analista de siniestros de Salud identifique un Punto Ciego en su gestión de casos complejos que genera demoras, o que comparta (Área Oculta) una habilidad para negociar que el equipo desconocía, mejorando la resolución de conflictos.
+En el equipo técnico/actuarial: La transparencia y la retroalimentación son vitales. Un líder reflexivo puede guiar a su equipo para que un actuario junior exponga sus dudas sobre la metodología de cálculo de reservas (Área Oculta) sin temor a ser juzgado, o para que un actuario senior reciba feedback sobre la claridad de sus explicaciones técnicas (Punto Ciego), mejorando la transferencia de conocimiento.
+En Retiro: La gestión de riesgos de longevidad y la comunicación con clientes sobre rentas vitalicias requiere alta precisión y empatía. La Ventana de Johari puede ayudar a los asesores a comprender sus Puntos Ciegos en la percepción del cliente o a revelar sus propias inseguridades sobre la volatilidad del mercado (Área Oculta), fortaleciendo la confianza interna y externa.
+
+-----------------------------------------------------------------------
+4) EJEMPLO NUMÉRICO O CASO CONCRETO
+Consideremos a Ana, jefa del equipo de Suscripción de Vida Individual en una aseguradora argentina. Ana se percibe a sí misma como una líder orientada a resultados, que delega eficazmente. Sin embargo, su equipo a menudo se siente presionado y no siempre comprende completamente sus expectativas.
+
+Ana decide implementar un ejercicio de retroalimentación estructurada, basado en los principios de la Ventana de Johari. Pide a su equipo que le den feedback anónimo sobre su estilo de liderazgo, y ella, a su vez, comparte algunas de sus propias preocupaciones y desafíos (auto-revelación).
+
+Resultados:
+- Punto Ciego revelado: El equipo le indica que, si bien delega, a menudo lo hace con plazos muy ajustados y sin ofrecer suficiente contexto sobre la importancia estratégica de la tarea. Esto genera estrés y la percepción de que no confía plenamente en sus capacidades. Ana no era consciente de este impacto.
+- Área Oculta expuesta: Ana comparte con su equipo que, en ocasiones, siente una gran presión por parte de la Gerencia para cumplir objetivos ambiciosos, lo que la lleva a acelerar los procesos. También revela que a veces duda sobre la mejor forma de comunicar ciertos cambios regulatorios complejos (como la Resolución SSN 287/2025 sobre reservas técnicas) a su equipo sin generar ansiedad.
+- Expansión del Área Abierta: Al recibir el feedback, Ana comprende su Punto Ciego y se compromete a mejorar la contextualización de las tareas y a gestionar los plazos de manera más realista. Al exponer sus propias presiones, el equipo empatiza más con ella y se siente más motivado a colaborar. La comunicación mejora, los malentendidos disminuyen y la confianza se fortalece, lo que se traduce en una suscripción más fluida y menos errores operativos.
+
+-----------------------------------------------------------------------
+5) APLICACIÓN PRÁCTICA PARA UN LÍDER DE EQUIPO
+Como líder, podés aplicar la Ventana de Johari para potenciar tu liderazgo reflexivo y el desarrollo de tu equipo:
+1.  Fomentá la retroalimentación: Creá un ambiente seguro donde tu equipo se sienta cómodo para darte feedback honesto sobre tus Puntos Ciegos. Implementá sesiones de feedback 360 o reuniones uno a uno donde solicites activamente su perspectiva.
+2.  Practicá la auto-revelación: Compartí con tu equipo tus propias ideas, sentimientos, desafíos y preocupaciones (dentro de límites profesionales). Esto reduce tu Área Oculta y construye confianza. Por ejemplo, podés expresar tus inquietudes sobre un nuevo proyecto o tus aprendizajes de un error pasado.
+3.  Observá y escuchá activamente: Prestá atención a las señales no verbales y a lo que no se dice explícitamente. Esto te ayudará a identificar posibles Puntos Ciegos en vos o en otros.
+4.  Promové la experimentación: Animate a probar nuevas formas de actuar o comunicar y pedí feedback sobre los resultados. Esto te permite explorar el Área Desconocida y descubrir nuevas facetas de tu liderazgo.
+5.  Utilizá el modelo como herramienta de coaching: Ayudá a los miembros de tu equipo a identificar sus propios Puntos Ciegos y Áreas Ocultas, fomentando su autoconciencia y mejorando su comunicación interpersonal. Esto es especialmente útil en roles que requieren alta interacción, como los de gestión de siniestros o atención al cliente.
+
+-----------------------------------------------------------------------
+6) ERRORES COMUNES O PUNTOS CIEGOS
+1.  Falta de seguridad psicológica: Si el ambiente no es seguro, la retroalimentación será superficial o inexistente, y la auto-revelación será percibida como una debilidad, no como una fortaleza.
+2.  No actuar sobre el feedback: Recibir retroalimentación y no hacer nada al respecto desmotiva al equipo y erosiona la confianza en el proceso.
+3.  Forzar la auto-revelación: Presionar a los miembros del equipo para que compartan información personal puede generar resistencia y resentimiento, aumentando el Área Oculta en lugar de reducirla.
+4.  Interpretar erróneamente el feedback: No reflexionar críticamente sobre la retroalimentación recibida o desestimarla por considerarla "incorrecta" impide el aprendizaje y la expansión del Área Abierta.
+5.  Enfocarse solo en los aspectos negativos: La Ventana de Johari debe usarse para identificar tanto fortalezas no reconocidas (Puntos Ciegos positivos) como áreas de mejora. Un enfoque puramente crítico es contraproducente.
+
+-----------------------------------------------------------------------
+7) EN UNA LÍNEA
+La Ventana de Johari es un mapa esencial para el líder reflexivo, que al expandir la autoconciencia y la transparencia mediante la retroalimentación y la auto-revelación, construye equipos más cohesionados y efectivos.
+
+-----------------------------------------------------------------------
+FUENTES DE REFERENCIA
+- Luft, J., & Ingham, H. (1955). The Johari window, a graphic model of interpersonal awareness. Proceedings of the Western Training Laboratory in Group Development.
+- Chapman, A. (2006). The Johari Window. Businessballs.com.
