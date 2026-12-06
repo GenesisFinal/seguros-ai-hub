@@ -1,0 +1,62 @@
+METAFORAS DIRECTIVAS Y REFLEXION CRITICA EN LA GESTION DE RIESGOS
+
+Fecha: 2026-12-06 | Área: Liderazgo con enfoque reflexivo | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+
+Las metáforas directivas son construcciones lingüísticas y conceptuales que los líderes utilizamos para explicar, simplificar y orientar la resolución de problemas complejos dentro de una gerencia de seguros. En el ámbito técnico de Vida, Retiro, Accidentes Personales y Salud, estas figuras mentales estructuran la forma en que tu equipo interpreta la realidad operativa, desde la suscripción de riesgos hasta la liquidación de siniestros. Sin embargo, cuando una metáfora directiva se vuelve rígida o insensible a los cambios del mercado, se transforma en un punto ciego cognitivo. El liderazgo con enfoque reflexivo exige examinar críticamente las metáforas que empleás cotidianamente, cuestionando si la analogía predominante -por ejemplo, concebir la cartera de riesgos como una máquina predecible o como un organismo biológico adaptable- potencia la innovación o, por el contrario, invisibiliza desvíos normativos, riesgos emergentes o problemas de clima laboral.
+
+-----------------------------------------------------------------------
+
+2) FÓRMULA / COMPONENTES / MECÁNICA
+
+El análisis crítico de una metáfora directiva se compone de cuatro fases operativas dentro del ciclo de gestión:
+
+- Identificación del marco implícito: Detectar qué lenguaje predomina en tus reuniones gerenciales (ej. terminología estrictamente bélica, mecanicista o puramente contable).
+- Deconstrucción analítica: Evaluar qué aspectos del negocio ilumina la metáfora y qué dimensiones críticas oculta (ej. si pensamos el área de siniestros como una línea de montaje industrial, podemos descuidar la empatía y el juicio experto del analista).
+- Contraste con la evidencia empírica: Cruzar los supuestos de la metáfora con los indicadores clave de desempeño (KPIs) y los informes de auditoría o de la Superintendencia de Seguros de la Nación (SSN).
+- Rediseño conceptual: Reemplazar o matizar la figura mental por una analogía que favorezca la resiliencia, la adaptabilidad y el pensamiento crítico de tu equipo técnico.
+
+-----------------------------------------------------------------------
+
+3) APLICABILIDAD POR RAMO / CONTEXTO
+
+- Seguros de Vida y Retiro: Las metáforas de tipo actuarial que reducen al asegurado a una simple tabla de mortalidad estática impiden percibir cambios socioculturales en la longevidad o alteraciones macroeconómicas que impactan en las tasas de rescate y lapse. Una mirada reflexiva permite ver al pasivo técnico como una relación dinámica con el asegurado.
+- Accidentes Personales y Salud: Concebir la gestión de siniestros bajo la metáfora de un filtro de exclusión defensivo genera fricción con los canales comerciales y degrada la experiencia del asegurado. Reemplazarla por una metáfora de calibración de garantías equilibra el rigor técnico con la solvencia reputacional de la compañía.
+
+-----------------------------------------------------------------------
+
+4) EJEMPLO NUMÉRICO O CASO CONCRETO
+
+Imaginá una gerencia de suscripción en una aseguradora de personas en Buenos Aires que operaba bajo la metáfora directiva de la cinta transportadora de fábrica, donde el objetivo excluyente era la velocidad de emisión para cumplir con la cuota comercial mensual. Ante un incremento del 18 por ciento en la frecuencia de siniestros tempranos en pólizas de vida individual, el equipo continuaba acelerando el proceso bajo la misma premisa. Al aplicar un enfoque reflexivo, el jefe de área cuestionó la metáfora mecanicista y propuso repensar el sector como un filtro de calidad selectivo. Esto permitió rediseñar las pautas de reaseguro automático y ajustar las reglas de validación médica, reduciendo la siniestropatía en un 7 por ciento durante el siguiente trimestre sin afectar la conversión comercial.
+
+-----------------------------------------------------------------------
+
+5) APLICACIÓN PRÁCTICA PARA UN LÍDER DE EQUIPO
+
+- Auditoría de lenguaje: Escuchá con atención las frases que repetís al delegar tareas o al evaluar desvíos técnicos con tus colaboradores directos.
+- Espacios de pausa reflexiva: Incorporá en las reuniones de seguimiento quincenales un bloque de cinco minutos para discutir si los procedimientos actuales responden a la realidad del mercado o a inercias operativas.
+- Calibración con tu superior directo: Discutí con la gerencia general si las métricas de gestión del área se sustentan en supuestos metáforas obsoletas o si acompañan la estrategia de solvencia a largo plazo.
+
+-----------------------------------------------------------------------
+
+6) ERRORES COMUNES O PUNTOS CIEGOS
+
+- Confundir la herramienta analítica con la realidad absoluta del negocio asegurador.
+- Desestimar el impacto emocional y cultural que ciertas metáforas agresivas o estrictamente mecanicistas generan sobre el personal técnico especializado.
+- Carecer de flexibilidad para cambiar de enfoque conceptual ante modificaciones normativas profundas o contextos de alta volatilidad financiera.
+
+-----------------------------------------------------------------------
+
+7) EN UNA LÍNEA
+
+Examinar las metáforas con las que conducís tu gerencia evita que analogías obsoletas se conviertan en riesgos invisibles para la sustentabilidad técnica.
+
+-----------------------------------------------------------------------
+
+FUENTES DE REFERENCIA
+- Schön, D. A. (1983). The Reflective Practitioner: How Professionals Think in Action. Basic Books.
+- Ley 17.418 de Contrato de Seguros y normativa complementaria de la Superintendencia de Seguros de la Nación (SSN).
+- Senge, P. M. (1990). La quinta disciplina: el arte y la práctica de la organización abierta al aprendizaje. Ediciones Alienta.
