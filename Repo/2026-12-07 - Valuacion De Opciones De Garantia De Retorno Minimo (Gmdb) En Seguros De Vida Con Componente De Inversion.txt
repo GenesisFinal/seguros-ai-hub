@@ -1,0 +1,63 @@
+VALUACION DE OPCIONES DE GARANTIA DE RETORNO MINIMO (GMDB) EN SEGUROS DE VIDA CON COMPONENTE DE INVERSION
+
+Fecha: 2026-12-07 | Área: Técnico actuarial / seguros de personas | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+En los seguros de vida con componente de inversión, como los productos universales o de tipo unit-linked, la Garantía de Muerte por Beneficio Mínimo (GMDB, por sus siglas en inglés) representa una opción financiera incorporada que asegura a los beneficiarios el pago de un monto mínimo al fallecer el asegurado, independientemente del rendimiento adverso de los fondos subyacentes donde se encuentre invertido el valor de cuenta. Desde una perspectiva actuarial y de gestión de riesgos, esta garantía opera de manera similar a una opción de venta (put option) americana o europea, donde el subyacente es el valor de cuenta del fondo y el precio de ejercicio es el beneficio garantizado en caso de muerte. Para tu equipo técnico, modelar y tasar adecuadamente esta opción resulta fundamental para evitar descalces de pasivos, dado que las fluctuaciones extremas en los mercados financieros incrementan la exposición de la aseguradora, especialmente cuando la expectativa de vida del asegurado se cruza con caídas prolongadas de los mercados de capitales.
+
+-----------------------------------------------------------------------
+
+2) FÓRMULA / COMPONENTES / MECÁNICA
+La valuación de la opción GMDB requiere combinar técnicas actuariales de vida con métodos de finanzas cuantitativas, habitualmente mediante simulaciones estocásticas de Monte Carlo bajo la medida neutral al riesgo. El valor presente de la pérdida esperada por la garantía en cada trayectoria de simulación se expresa mediante la siguiente ecuación general:
+
+PV(GMDB) = Suma desde t=1 hasta n de [ v^t * q_{x+t-1} * max(G_t - AV_t, 0) ]
+
+Donde:
+- v^t es el factor de descuento financiero a la tasa libre de riesgo en el periodo t.
+- q_{x+t-1} es la probabilidad de muerte del asegurado de edad x entre las edades x+t-1 y x+t.
+- G_t es el beneficio por muerte garantizado estipulado contractualmente en el momento t.
+- AV_t (Account Value) es el valor de cuenta proyectado del fondo de inversión en el momento t antes del pago del siniestro.
+- max(G_t - AV_t, 0) representa el valor intrínseco de la opción de venta en caso de fallecimiento, el cual se activa únicamente si el valor garantizado supera al saldo acumulado en la cuenta del asegurado.
+
+-----------------------------------------------------------------------
+
+3) APLICABILIDAD POR RAMO / CONTEXTO
+Este tipo de garantías incide de manera directa en los seguros de Vida Individual con componente de ahorro o inversión, y en menor medida en ciertos esquemas estructurados del ramo Retiro que ofrecen coberturas combinadas. En el mercado de seguros argentino, donde la volatilidad macroeconómica y financiera impacta de forma directa sobre las carteras de inversión y los instrumentos en moneda extranjera o atados a índices, la exposición a la opción GMDB se amplifica si las inversiones de respaldo no están inmunizadas adecuadamente. Tu gerencia debe supervisar que el área de suscripción y los actuarios de productos evalúen si el recargo por la opción (cargado en la prima de riesgo o deducido de las comisiones de gestión del fondo) resulta suficiente frente a escenarios de estrés financiero severo.
+
+-----------------------------------------------------------------------
+
+4) EJemplo NUMÉRICO O CASO CONCRETO
+Considerá una póliza de vida universal emitida para un asegurado de 50 años. El beneficio garantizado por muerte (G_t) se mantiene fijo en 100.000 dólares. En el año t = 5, la probabilidad anual de muerte estimada por las tablas biométricas es q_55 = 0,0050. Debido a una caída abrupta en los mercados financieros, el valor de cuenta simulado para ese periodo (AV_5) desciende a 85.000 dólares. La tasa libre de riesgo anual es del 4 por ciento, por lo que el factor de descuento v^5 es aproximadamente 0,8219. 
+
+El valor intrínseco de la garantía en ese momento es max(100.000 - 85.000, 0) = 15.000 dólares. 
+Multiplicando por la probabilidad de ocurrencia del evento y por el factor de descuento, el aporte de ese año al valor presente de la opción GMDB para esa trayectoria es:
+0,8219 * 0,0050 * 15.000 = 61,64 dólares. 
+Este cálculo debe repetirse en miles de trayectorias estocásticas para capturar la dispersión completa del riesgo financiero y demográfico.
+
+-----------------------------------------------------------------------
+
+5) APLICACIÓN PRÁCTICA PARA UN LÍder DE EQUIPO
+Como jefe de área, debés asegurar la integración fluida entre los equipos de inversiones, modelación actuarial y contabilidad técnica para cumplir con los marcos de solvencia y valuación de pasivos:
+- Solicitá a tu equipo de modelación simulaciones de Monte Carlo incorporando caídas de mercado del orden del 30 por ciento para evaluar la suficiencia de las reservas técnicas adicionales por garantías financieras.
+- Establecé revisiones trimestrales de los supuestos de correlación entre la mortalidad y el desempeño de los fondos de inversión (riesgo de selección adversa dinámica).
+- Coordiná con tu superior directo la presentación de informes de sensibilidad sobre el impacto del capital económico ante variaciones en la tasa técnica de descuento y la volatilidad del subyacente.
+
+-----------------------------------------------------------------------
+
+6) ERRORES COMUNES O PUNTOS CIEGOS
+- Asumir independencia estricta entre la mortalidad y el rendimiento financiero, ignorando que en contextos de crisis sistémica pueden registrarse desvíos conjuntos en la experiencia de retiros masivos y siniestralidad.
+- Utilizar determinísticamente una tasa de rendimiento fija para proyectar el valor de cuenta en lugar de emplear valuaciones estocásticas que capturen la cola de la distribución de pérdidas.
+- Confundir la reserva matemática tradicional de vida con la provisión requerida para pasivos contingentes derivados de opciones financieras embebidas complejas.
+
+-----------------------------------------------------------------------
+
+7) EN UNA LÍNEA
+La valuación actuarial de la garantía GMDB transforma una opción financiera implícita en un pasivo cuantificable mediante la combinación de proyecciones estocásticas de mercado y tasas de mortalidad.
+
+-----------------------------------------------------------------------
+FUENTES DE REFERENCIA
+- International Actuarial Association (IAA). Stochastic Modeling - Valuation and Financial Risks.
+- Dickson, D. C. M. Insurance Risk and Ruin. Cambridge University Press.
+- Ley 20.091 de Entidades de Seguros y su Control - Superintendencia de Seguros de la Nación (SSN).
