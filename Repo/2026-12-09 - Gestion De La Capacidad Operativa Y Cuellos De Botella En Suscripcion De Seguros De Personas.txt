@@ -1,0 +1,65 @@
+GESTION DE LA CAPACIDAD OPERATIVA Y CUellos DE BOTELLA EN SUSCRIPCION DE SEGUROS DE PERSONAS
+
+Fecha: 2026-12-09 | Área: Gestión y liderazgo operativo | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+La gestión de la capacidad operativa en una gerencia de suscripción de seguros de personas refiere al análisis sistemático y control del volumen de solicitudes de propuestas de Vida, Retiro, Accidentes Personales y Salud en relación con los recursos humanos y tecnológicos disponibles. Un cuello de botella se produce cuando la tasa de llegada de solicitudes supera la capacidad de procesamiento de los analistas o de las áreas médicas y financieras de apoyo, generando un incremento en el tiempo de ciclo de emisión de pólizas, deterioro en la experiencia del canal comercial y riesgo de selección adversa si las pautas de subscripción se flexibilizan por presión operativa. Para mantener la eficiencia, tu equipo debe identificar las restricciones principales mediante la teoría de restricciones y balancear la carga de trabajo entre suscripción automatizada y análisis experto humano.
+
+-----------------------------------------------------------------------
+
+2) FÓRMULA / COMPONENTES / MECÁNICA
+La capacidad operativa de suscripción se modela analizando la utilización del recurso a través de la relación entre la carga de demanda y la capacidad efectiva:
+
+Utilizacion Operativa = (Demanda de Solicitudes x Tiempo Promedio de Procesamiento) / Capacidad Horaria Disponible del Equipo
+
+Los componentes críticos de esta mecánica operativa son:
+- Tasa de llegada de solicitudes por canal (directo, brókers, agentes institorios).
+- Tiempo de ciclo por trámite (desde la ingesta en el sistema core hasta la emisión o rechazo).
+- Capacidad nominal versus capacidad efectiva (descontando ausentismo, tareas administrativas y reuniones).
+- Tasa de reanalís o devoluciones por información incompleta de salud o financiera.
+
+-----------------------------------------------------------------------
+
+3) APLICABILIDAD POR RAMO / CONTEXTO
+El impacto de los cuellos de botella varía según el ramo de personas bajo suscripción:
+- Vida Individual y Retiro: Los cuellos de botella suelen ubicarse en la validación de declaraciones juradas de salud y en los dictámenes del médico legista o auditor médico. Un retraso excesivo en la emisión de coberturas con componente de ahorro (como rentas vitalicias o seguros dotales) genera desistimiento por parte del asegurado y pérdida de primas captadas para el fondo de inversión de la compañía.
+- Accidentes Personales (AP): Al tratarse de carteras masivas o colectivas, el cuello de botella es principalmente sistémico e informático. La dependencia de procesos manuales para altas masivas colapsa la operación si no se implementan reglas de straight-through processing.
+- Salud: Las solicitudes complejas requieren la intervención de comités de suscripción médica. Si la capacidad de análisis de estos comités es limitada, se frena la comercialización de productos de gastos médicos mayores.
+
+-----------------------------------------------------------------------
+
+4) EJemplo numérico o caso concreto
+Imaginá que tu equipo de suscripción en Vida Individual recibe un promedio de 2.000 solicitudes mensuales. Cada solicitud requiere un tiempo promedio de procesamiento de 45 minutos (0,75 horas) por parte de un analista técnico. La demanda total mensual de esfuerzo es de 2.000 x 0,75 = 1.500 horas de trabajo.
+Si contás con 10 analistas dedicados a suscripción y cada uno dispone de 150 horas operativas efectivas al mes (descontando licencias, capacitación y reuniones), la capacidad total mensual de tu equipo es de 10 x 150 = 1.500 horas. La utilización operativa es del 100 por ciento. 
+Ante un incremento estacional del 20 por ciento en la campaña de ventas de fin de año (llegando a 2.400 solicitudes o 1.800 horas requeridas), la capacidad se satura por completo. Sin horas extra o automatización mediante reglas preaprobadas, el tiempo de ciclo pasa de un promedio de 48 horas a más de 10 días hábiles, afectando los acuerdos de nivel de servicio (SLA) comprometidos con los productores asesores de seguros.
+
+-----------------------------------------------------------------------
+
+5) APlicación práctica para un líder de equipo
+Como jefe de área en la gerencia de seguros de personas, debés implementar las siguientes acciones de gestión operativa:
+- Monitorear semanalmente el indicador de tiempo de ciclo de emisión y la tasa de solicitudes pendientes en bandeja de entrada por cada analista.
+- Establecer umbrales de reasignación automática de cargas cuando un subsegmento (por ejemplo, riesgos agravados o sumas aseguradas elevadas) supere la capacidad individual del especialista.
+- Evaluar junto a tu superior directo la implementación de matrices de decisión simplificadas para elevar el porcentaje de emisión directa sin intervención humana en riesgos de baja complejidad.
+- Revisar los motivos de devolución de expedientes a los canales comerciales para eliminar los reintentos que congestionan la operación diaria.
+
+-----------------------------------------------------------------------
+
+6) Errores comunes o puntos ciegos
+- Confundir dotación total con capacidad efectiva, ignorando el impacto de las tareas administrativas y la rotación de personal en el rendimiento operativo.
+- Intentar resolver cuellos de botella complejos únicamente incorporando más personal operativo sin antes simplificar los circuitos y reglas de suscripción.
+- Descuidar la calidad técnica de la suscripción en momentos de alta demanda con el único objetivo de bajar los tiempos de ciclo, incrementando peligrosamente la siniestralidad futura de la cartera.
+- No medir el tiempo de espera del cliente externo frente al tiempo de procesamiento interno real.
+
+-----------------------------------------------------------------------
+
+7) En una línea
+Identificar y mitigar los cuellos de botella en la suscripción de personas protege la rentabilidad técnica de la cartera sin sacrificar la agilidad comercial que exige el mercado.
+
+-----------------------------------------------------------------------
+
+FUENTES DE REFERENCIA
+- Ley 17.418 de Contrato de Seguros - Normativa sobre celebración y perfeccionamiento del contrato.
+- Goldratt, E. M. - La Meta: Un proceso de mejora continua aplicado a la gestión de operaciones y capacidad.
+- Pautas técnicas y regulatorias de suscripción de riesgos de personas bajo supervisión de la Superintendencia de Seguros de la Nación (SSN).
