@@ -1,0 +1,77 @@
+BLOCKCHAIN Y SMART CONTRACTS EN LA AUTOMATIZACION DE COASEGUROS Y REASEGUROS DE VIDA
+
+Fecha: 2026-12-10 | Área: Tendencias de mercado y tecnología | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+
+La implementación de tecnología de registro distribuido (blockchain) y contratos inteligentes (smart contracts) en la gestión de coaseguros y reaseguros dentro del mercado de seguros de personas representa un cambio estructural en la liquidación de compromisos técnicos y financieros. Tradicionalmente, la administración de riesgos cedidos y coasegurados opera bajo un esquema de silos informáticos donde cada entidad procesa sus propias cuentas corrientes, notas de cobertura y liquidaciones de siniestros de manera descentralizada y asincrónica, generando altas fricciones operativas, costos de conciliación y demoras en el flujo de fondos. Un contrato inteligente es un código autoejecutable desplegado en una red blockchain permissionada que codifica las reglas de suscripción, los porcentajes de cesión, las primas netas de reaseguro y las condiciones de exigibilidad de siniestros mayores. Al automatizar estos procesos, se elimina la necesidad de reconciliaciones manuales entre cedentes, reaseguradores y coaseguradores, garantizando una única fuente de verdad inmutable y transparente para toda la torre de riesgo en carteras de Vida Colectivo o Grandes Riesgos de Accidentes Personales.
+
+-----------------------------------------------------------------------
+
+2) FÓRMULA / COMPONENTES / MECÁNICA
+
+La arquitectura operativa de un smart contract aplicado a reaseguro de excedentes o cuota parte en seguros de personas se basa en la ejecución determinista de funciones financieras y actuariales. La mecánica de liquidación de prima cedida (PC) y siniestro recuperable (SR) se formaliza mediante la lógica de programación sobre la red distribuida:
+
+PC = Prima Bruta Emitida (PBE) x (1 - Tasa de Retención Propia (TRP)) - Comisiones Contractuales (CC)
+
+SR = Siniestro Ocurrido y Notificado (SON) x Porcentaje de Cesión Contractual (PCC)
+
+Los componentes principales del sistema son:
+- Nodos de la Red Permissionada: Integrados por la compañía cedente, el líder del coaseguro, los reaseguradores participantes y, eventualmente, la autoridad de control o supervisión técnica bajo un rol de observador regulatorio.
+- Oráculos de Datos: Conectores seguros que validan eventos del mundo real, tales como la ocurrencia de un siniestro amparado validado en el sistema core de la cedente o la validación de tablas de mortalidad y supervivencia.
+- Código de Liquidación Automática: Ejecución inmediata de transferencias o asientos de compensación contable en fichas de saldo apenas el oráculo confirma el cumplimiento de las condiciones pactadas en el contrato matriz.
+
+-----------------------------------------------------------------------
+
+3) APLICABILIDAD POR RAMO / CONTEXTO
+
+En el mercado asegurador argentino y regional, esta tecnología encuentra su máxima aplicabilidad en ramos de personas caracterizados por la coasegurización de grandes carteras o la necesidad de reaseguro proporcional y no proporcional complejo:
+
+- Vida Colectivo y Grandes Riesgos: Caracterizado por sumas aseguradas elevadas por individuo y exposiciones acumuladas por catástrofe en una misma locación. La gestión mediante contratos inteligentes agiliza el recupero de siniestros catastróficos y reduce el ciclo de caja.
+- Accidentes Personales (Carteras Masivas): En esquemas de alta transaccionalidad y baja prima unitaria, la conciliación manual de extractos de coaseguro es inviable operativa y financieramente. La automatización vía blockchain permite liquidar masivamente micro-transacciones sin error humano.
+- Retiro y Vida Individual (Excedentes de Capital): Permite gestionar de forma transparente la cesión de riesgos biométricos complejos (longevidad o mortalidad extrema) con reaseguradores internacionales, asegurando el cumplimiento estricto de los márgenes de solvencia y capital mínimo exigidos por la Superintendencia de Seguros de la Nación (SSN).
+
+-----------------------------------------------------------------------
+
+4) EJemplo NUMÉRICO O CASO CONCRETO
+
+Considerá una cartera de Vida Colectivo en una aseguradora argentina con una emisión mensual de prima bruta de 100.000.000 de pesos. La compañía opera con un esquema de coaseguros donde retiene el 40 por ciento y cede el 60 por ciento restante distribuido entre dos coaseguradores en partes iguales (30 por ciento cada uno). Adicionalmente, posee un contrato de reaseguro de exceso de pérdida para siniestros catastróficos.
+
+Bajo el modelo tradicional, el área administrativa de tu gerencia invierte un promedio de 15 días hábiles posteriores al cierre de mes en cruzar planillas Excel, emitir notas de débito y crédito, y conciliar diferencias por comisiones o impuestos. Con la implementación de un smart contract, al registrarse la emisión en el core, el contrato inteligente ejecuta de forma simultánea e instantánea:
+- Asigna 30.000.000 de pesos de prima neta y pasivo técnico proporcional a cada coasegurador en el libro mayor distribuido.
+- Descuenta automáticamente la comisión de intermediación pactada del 15 por ciento.
+- Si ocurre un siniestro amparado de 50.000.000 de pesos, el contrato verifica de manera inmediata la cuota parte correspondiente, generando el derecho de cobro exigible en el ledger sin discusión sobre la procedencia de la documentación base, reduciendo el ciclo de recupero de siniestros de 45 días a menos de 48 horas.
+
+-----------------------------------------------------------------------
+
+5) APLICACIÓN PRÁCTICA PARA UN LÍDER DE EQUIPO
+
+Como líder de una gerencia de seguros de personas, tu rol frente a esta tendencia tecnológica implica:
+- Evaluar la eficiencia operativa de tu sector de administración de contratos y reaseguros, midiendo el costo por conciliación y el tiempo de ciclo de cobro a reaseguradores.
+- Impulsar pruebas de concepto (PoC) cerradas con socios reaseguradores y coaseguradores locales para validar la interoperabilidad entre los sistemas legados y redes blockchain permissionadas (como Hyperledger Fabric o similares).
+- Capacitar a tu equipo técnico en la comprensión de la lógica de contratos inteligentes para que participen activamente en el diseño de las reglas de negocio que luego serán traducidas a código informático.
+- Monitorear el cumplimiento normativo exigido por la SSN respecto al resguardo de información y la auditabilidad de los registros contables y técnicos.
+
+-----------------------------------------------------------------------
+
+6) ERRORES COMUNES O PUNTOS CIEGOS
+
+- Creer que la tecnología elimina el riesgo legal: Un smart contract ejecuta lo que el código indica, pero si las cláusulas contractuales originales son ambiguas o sujetas a interpretación jurídica, el error se automatiza y multiplica.
+- Descuidar la calidad del dato de entrada (Garbage In, Garbage Out): Si el oráculo o el sistema core alimenta al contrato inteligente con datos erróneos de siniestralidad o exposición, la liquidación automática arrojará resultados financieros incorrectos.
+- Subestimar la resistencia al cambio cultural en el equipo administrativo y en los socios reaseguradores tradicionales, que suelen desconfiar de los procesos automatizados no supervisados visualmente.
+- Omitir los costos de infraestructura inicial y la complejidad de gobernanza en redes permissionadas multi-empresa.
+
+-----------------------------------------------------------------------
+
+7) EN UNA LÍNEA
+
+La automatización de coaseguros y reaseguros mediante smart contracts transforma la fricción operativa y las demoras de conciliación en liquidaciones instantáneas, transparentes y auditables en tiempo real.
+
+-----------------------------------------------------------------------
+
+FUENTES DE REFERENCIA
+- Ley 20.091 de Entidades de Seguros y su Control - Superintendencia de Seguros de la Nación.
+- Normativa General de la Actividad Aseguradora (Resolución SSN 38.708 y modificatorias sobre Sistemas de Control Interno y Gestión de Riesgos).
+- European Insurance and Occupational Pensions Authority (EIOPA) - Papers on Blockchain and Smart Contracts in Insurance Operations.
