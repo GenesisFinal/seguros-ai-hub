@@ -1,0 +1,61 @@
+PRESUPUESTO BASE CERO (ZBB) EN GERENCIAS DE SEGUROS DE PERSONAS
+
+Fecha: 2026-12-11 | Área: Administración de empresas | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+El Presupuesto Base Cero (ZBB, por sus siglas en inglés) es una metodología de gestión financiera y administrativa que rompe con la inercia del presupuesto tradicional incremental. Mientras que el modelo histórico parte de lo gastado en el ejercicio anterior y le añade un porcentaje por inflación o expansión, el ZBB exige que cada unidad o paquete de decisión sea justificado desde cero en cada ciclo anual. Para tu gerencia en el mercado de seguros de personas y retiro, esto implica que ningún recurso destinado a suscripción, analítica de siniestros, canales comerciales o estructura de staff se da por sentado. Cada costo operativo y de administración (G&A) debe demostrar de forma explícita el valor que aporta a la solvencia técnica, la eficiencia operativa y los objetivos estratégicos de la compañía.
+
+-----------------------------------------------------------------------
+2) FÓRMULA / COMPONENTES / MECÁNICA
+La mecánica del ZBB se estructura mediante paquetes de decisión y un proceso de jerarquización que se desglosa operativamente de la siguiente manera:
+
+1. Identificación de Unidades de Decisión (UD): Cada actividad de tu gerencia (por ejemplo, auditoría médica de siniestros de Vida, emisión de pólizas de Retiro, desarrollo de tarificadores de Accidentes Personales) se aísla como una unidad independiente.
+2. Formulación de Paquetes de Decisión: Para cada UD se definen niveles de gasto alternativos. Usualmente se establece un nivel mínimo o de supervivencia (por debajo del cual la actividad no puede realizarse y se vulnera el cumplimiento normativo de la Superintendencia de Seguros de la Nación - SSN) y niveles incrementales que añaden calidad, velocidad o automatización.
+3. Jerarquización (Ranking): La Dirección y el Comité de Finanzas ordenan todos los paquetes de decisión de la aseguradora en función de su criticidad estratégica, su impacto en la suscripción rentable y su retorno sobre el capital ajustado por riesgo (RAROC).
+
+La ecuación conceptual que rige el proceso asigna los recursos disponibles (Ingresos netos por primas menos margen de solvencia requerido y reservas técnicas) hasta agotar el presupuesto asignado, partiendo de una sumatoria donde ningún costo histórico sobrevive por inercia:
+Presupuesto Total Gerencial = Sumatoria de Paquetes de Decisión Aprobados (Nivel Base + Niveles Incrementales Justificados)
+
+-----------------------------------------------------------------------
+3) APLICABILIDAD POR RAMO / CONTEXTO
+En el ámbito de los seguros de personas y retiro, la aplicación del ZBB varía según las particularidades de cada ramo:
+
+- Seguros de Vida (Individual y Colectivo): El ZBB permite auditar con precisión los costos de suscripción médica, las comisiones indirectas y los gastos de retención de carteras masivas. Se evalúa si los procesos de reaseguro y los sistemas de administración de pólizas justifican su costo operativo frente a la tasa de persistencia real de los asegurados.
+- Seguros de Retiro: Al tratarse de productos de capitalización y acumulación de largo plazo con alta sensibilidad a la tasa de interés y a los gastos de gestión financiera, el ZBB focaliza el análisis en los costos de administración de los fondos segregados, los gastos de custodia de activos elegibles y la estructura operativa de pagos de rentas vitalicias.
+- Accidentes Personales y Salud: En estos ramos de alta transaccionalidad y frecuencia de siniestros, el ZBB ayuda a examinar la eficiencia de los circuitos de liquidación, el costo de las redes prestacionales médicas y la automatización del proceso de indemnización para evitar desvíos en los gastos de explotación (expansiones ineficientes de structure).
+
+-----------------------------------------------------------------------
+4) EJEMPLO NUMÉRICO O CASO CONCRETO
+Imaginá que conducís la Gerencia de Operaciones y Suscripción de Vida en una aseguradora de mediano porte en Argentina. El presupuesto histórico de tu área para el año anterior fue de 100.000.000 de pesos en gastos operativos directos. Aplicando un esquema incremental con una inflación proyectada del 30 por ciento, el presupuesto automático habría ascendido a 130.000.000 de pesos.
+
+Al implementar ZBB, tu equipo desglosa la gerencia en tres paquetes de decisión principales y los somete a análisis crítico:
+- Paquete A (Operación Mínima Regulatoria y Suscripción Básica): 75.000.000 de pesos. Incluye el plantel mínimo de suscripción de riesgos y el cumplimiento estricto de los circuitos normativos exigidos por la SSN.
+- Paquete B (Automatización de Emisión y Reglas STP - Straight-Through Processing): 20.000.000 de pesos. Permite automatizar la suscripción de pólizas masivas de vida previsional, reduciendo el costo unitario por trámite un 15 por ciento.
+- Paquete C (Capacitación Avanzada y Consultoría Externa Discrecional): 15.000.000 de pesos. Gastos orientados a mejoras accesorias no críticas para el ciclo anual inmediato.
+
+El Comité de Presupuesto analiza la jerarquización y aprueba los Paquetes A y B de manera íntegra, mientras que el Paquete C es rechazado por no aportar un retorno directo a la solvencia técnica en ese periodo. El presupuesto final aprobado es de 95.000.000 de pesos. Lograste una reducción real del gasto del 5 por ciento respecto al año histórico, a pesar de contextos inflacionarios, optimizando la asignación de recursos hacia la eficiencia tecnológica (Paquete B).
+
+-----------------------------------------------------------------------
+5) APLICACIÓN PRÁCTICA PARA UN LÍDER DE EQUIPO
+Como líder de área, tu rol en un proceso de ZBB no es pasivo ni debe vivirse como un recorte punitivo, sino como una oportunidad de empoderamiento estratégico:
+- Defendé tus prioridades con métricas de valor: Cuando te reúnas con tu superior directo o el área de Finanzas para defender tu presupuesto, no argumentes en función de lo que gastaste el año pasado. Demostrá qué volumen de siniestros liquida tu equipo, cuál es el costo por póliza emitida y cómo cada peso solicitado impacta en la relación de gastos técnicos (Expense Ratio).
+- Involucrá a tus mandos medios: Realizá talleres internos con tus supervisores de suscripción y siniestros para mapear actividades y detectar tareas obsoletas o duplicadas. Esto genera un profundo sentido de propiedad y responsabilidad fiscal en tu equipo.
+- Establecé indicadores de eficiencia (KPIs): Monitoreá de forma mensual el costo por trámite y la productividad por colaborador para validar que los recursos aprobados bajo base cero se traduzcan en la agilidad operativa esperada.
+
+-----------------------------------------------------------------------
+6) ERRORES COMUNES O PUNTOS CIEGOS
+- Confundir ZBB con un recorte lineal ciego: Aplicar reducciones porcentuales equitativas a todos los departamentos sin evaluar las unidades de decisión destruye capacidades críticas, afectando justamente áreas sensibles como el control antifraude o el cumplimiento normativo.
+- Considerar el ZBB como un ejercicio de una sola vez: El presupuesto base cero pierde su eficacia si se implementa únicamente en momentos de crisis financiera y no se institucionaliza como una cultura de revisión periódica de procesos.
+- Subestimar la carga operativa inicial: El ZBB exige un volumen elevado de documentación, análisis de procesos y tiempo de gestión en sus primeras etapas. Si no se planifica adecuadamente, puede generar resistencia operativa y fatiga en los equipos técnicos.
+
+-----------------------------------------------------------------------
+7) EN UNA LÍNEA
+El Presupuesto Base Cero transforma la gestión gerencial al obligar a justificar cada recurso desde cero, alineando los costos operativos de los seguros de personas estrictamente con la creación de valor y la solvencia técnica.
+
+-----------------------------------------------------------------------
+FUENTES DE REFERENCIA
+- Ley 20.091 de Entidades de Seguros y su Control - Superintendencia de Seguros de la Nación (SSN).
+- Liker, J. K., & Convis, G. L. (The Toyota Way to Lean Leadership): Aplicación de principios de eficiencia y eliminación de despilfarro en procesos administrativos.
+- Documentos técnicos sobre metodologías de control de gastos y ZBB en industrias reguladas de servicios financieros y seguros (Bain & Company / McKinsey & Company).
