@@ -1,0 +1,53 @@
+VALUACIÓN DE OPCIONES DE GARANTÍA DE ACUMULACIÓN MÍNIMA (GMAB) EN SEGUROS DE VIDA CON COMPONENTE DE INVERSIÓN
+
+Fecha: 2026-12-12 | Área: Profundización técnica avanzada | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+Las opciones de Garantía de Acumulación Mínima por Beneficio al Vencimiento (GMAB, por sus siglas en inglés) son componentes de opción financiera embebidos en pólizas de seguros de vida con ahorro o unit-linked. A través de este mecanismo, la compañía aseguradora garantiza al asegurado o beneficiario que, al cabo de un período de acumulación determinado (por ejemplo, 10 años), el valor de la cuenta de inversión no será inferior a un piso prestablecido, típicamente el capital neto aportado capitalizado a una tasa fija o el 100 por ciento de las primas pagadas netas de gastos. Desde la perspectiva de la gestión de pasivos técnicos, la GMAB se comporta exactamente igual que una opción de venta (put option) europea o americana sobre un activo financiero de riesgo. Si al vencimiento el valor de mercado del fondo vinculado es inferior al valor garantizado, la aseguradora debe absorber la diferencia mediante una transferencia de capital desde su reserva especial de garantía. Para tu equipo técnico, modelar y tasar correctamente este riesgo exige combinar metodologías actuariales tradicionales de supervivencia con técnicas avanzadas de finanzas cuantitativas, como el cálculo estocástico bajo la medida neutral al riesgo.
+
+-----------------------------------------------------------------------
+
+2) FÓRMULA / COMPONENTES / MECÁNICA
+Matemáticamente, el pago de la garantía GMAB en el horizonte temporal T para un contrato individual se define como la función de pago contingente: Payoff(T) = max(G(T) - S(T), 0), donde G(T) representa el valor garantizado del fondo al tiempo T y S(T) es el valor de mercado estocástico del fondo de inversión subyacente. Para determinar el valor presente de esta opción en t = 0, se utiliza el marco de valoración neutral al riesgo, descontando la expectativa matemática del pago futuro a la tasa libre de riesgo libre de arbitraje: V(0) = E^Q [ exp(-int_0^T r(t)dt) * max(G(T) - S(T), 0) ], donde Q denota la medida de probabilidad neutral al riesgo y r(t) es la tasa de interés estocástica o determinística de referencia. En la práctica actuarial, dado que la trayectoria del fondo S(T) está sujeta tanto al rendimiento financiero como a la probabilidad de que el asegurado permanezca con vida y mantenga la póliza activa, la valuación incorpora funciones de decremento múltiple que combinan la mortalidad (q_x) y la tasa de rescate o caducidad anticipada (lapse rate). Por lo tanto, el pasivo técnico total por GMAB surge de integrar la valuación de la opción financiera con las proyecciones demográficas de la cartera bajo simulaciones de Monte Carlo.
+
+-----------------------------------------------------------------------
+
+3) APLICABILIDAD POR RAMO / CONTEXTO
+Este tipo de garantías opera principalmente en seguros de vida de la rama patrimonial mixta o planes de retiro estructurados bajo la modalidad unit-linked, donde el riesgo de inversión es transferido formalmente al asegurado pero condicionado por un piso mínimo de protección regulado. En el mercado de seguros de personas, la Superintendencia de Seguros de la Nación (SSN) exige que cualquier compromiso de rentabilidad mínima o devolución de primas esté respaldado por reservas matemáticas adecuadas y un régimen estricto de capitales mínimos. En los seguros de vida individual de largo plazo con componente de ahorro, la GMAB mitiga la reticencia comercial del tomador frente a la volatilidad de los mercados financieros locales o internacionales, pero traslada un riesgo severo de cola a la compañía. Si se producen caídas abruptas y sostenidas en los activos subyacentes, el pasivo de la aseguradora se expande exponencialmente, tensionando la liquidez y exigiendo una correlación fina con la estrategia de Gestión de Activos y Pasivos (ALM).
+
+-----------------------------------------------------------------------
+
+4) EJemplo NUMÉRICO O CASO CONCRETO
+Imaginá un producto de vida universal emitido en el mercado local con un horizonte de acumulación T = 5 años. Un asegurado aporta una prima única neta inicial S(0) de 10.000.000 de pesos argentinos. La póliza incluye una cláusula GMAB que garantiza que el fondo no será inferior a G(5) = 10.000.000 de pesos (garantía de devolución del 100 por ciento del capital nominal) al cabo de los 5 años, independientemente de la evolución del fondo de renta variable subyacente. Supongamos una tasa libre de riesgo anual constante del 4 por ciento y una volatilidad anualizada del fondo subyacente del 20 por ciento. Aplicando la fórmula analítica de Black-Scholes adaptada para opciones de venta sobre activos sin pago de dividendos, donde el precio de ejercicio K es 10.000.000 y el precio actual del activo S(0) es 10.000.000, el costo actuarial inicial de la opción de garantía (la prima de riesgo pura que la aseguradora debería cobrar o cargar en las comisiones del fondo) se calcula en aproximadamente 850.000 pesos. Si al año 5 el fondo cae a 8.000.000 de pesos debido a un shock de mercado, la aseguradora deberá reconocer un pasivo por insuficiencia y transferir 2.000.000 de pesos para cubrir la diferencia exigida por el contrato.
+
+-----------------------------------------------------------------------
+
+5) APLICACIÓN PRÁCTICA PARA UN LÍder de equipo
+Como líder de una gerencia técnica, tu rol principal consiste en alinear los modelos de tarificación de tu equipo actuarial con los requerimientos de solvencia y el apetito de riesgo definido por el directorio. Debes exigir los siguientes controles operativos:
+- Validar que las simulaciones de Monte Carlo para la valuación de GMAB consideren al menos 10.000 trayectorias estocásticas independientes para capturar adecuadamente los riesgos de cola.
+- Monitorear trimestralmente el indicador de delta y vega de la cartera de opciones embebidas para evaluar la sensibilidad ante movimientos en las tasas de interés y la volatilidad del mercado.
+- Coordinar con el área de inversiones una estrategia de cobertura dinámica (hedging) basada en la compra de opciones financieras externas o la estructuración de bonos sintéticos que mitiguen la exposición neta de la aseguradora.
+- Reportar ante tu superior directo las pruebas de estrés estregadas bajo escenarios macroeconómicos adversos, cuantificando el impacto exacto sobre el capital mínimo requerido y la exigencia de reservas técnicas adicionales.
+
+-----------------------------------------------------------------------
+
+6) ERRORES COMUNES O PUNTOS CIEGOS
+- Ignorar la correlación entre la tasa de caducidad (lapses) y el valor intrínseco de la opción: los asegurados tienden a mantener masivamente las pólizas cuando la opción está "in the money" (fondo por debajo de la garantía), incrementando drásticamente el pasivo esperado de la compañía.
+- Utilizar modelos determinísticos simples para estimar pasivos de opciones financieras de largo plazo, omitiendo la no linealidad del beneficio y la convexidad propia de las opciones de venta.
+- Desfasar la moneda de la garantía respecto a los activos de respaldo, generando un riesgo cambiario implícito que magnifica el costo de cobertura en escenarios de alta devaluación o volatilidad macroeconómica.
+- No actualizar de forma periódica los supuestos demográficos y financieros bajo las normativas vigentes de la SSN, subestimando la verdadera magnitud del capital de solvencia basado en riesgo.
+
+-----------------------------------------------------------------------
+
+7) EN UNA LÍNEA
+La correcta valuación estocástica y la cobertura activa de las opciones GMAB garantizan la solvencia patrimonial de la aseguradora frente a escenarios adversos en los fondos de inversión vinculados.
+
+-----------------------------------------------------------------------
+
+FUENTES DE REFERENCIA
+- Ley 20.091 de Entidades de Seguros y su Control.
+- Superintendencia de Seguros de la Nación (SSN) - Normas de Tarificación y Constitución de Reservas Técnicas para Seguros de Vida.
+- Dickson, D. C. M. (Insurance Risk and Ruin). Cambridge University Press.
+- Hardy, M. R. (Investment Guarantees: Modeling and Risk Management for Life Insurance). Wiley.
