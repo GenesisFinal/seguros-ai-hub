@@ -1,0 +1,60 @@
+IMPACTO Y GESTION OPERATIVA DE LA MODALIDAD PRESTACIONAL EN SEGUROS DE SALUD BAJO LA NORMATIVA SSN
+
+Fecha: 2026-12-15 | Área: Regulación argentina | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+1) CONCEPTO
+(Explicación técnica, rigurosa y conceptual)
+-----------------------------------------------------------------------
+La habilitación y regulación de los seguros de salud bajo modalidad prestacional en el mercado argentino, impulsada recientemente por la Superintendencia de Seguros de la Nación (SSN) mediante marcos específicos como la Resolución SSN 258/2026 y sus sucesivas adecuaciones normativas, representa un cambio profundo en la órbita de las gerencias de seguros de personas. A diferencia de los esquemas tradicionales de reembolso o indemnizatorios fijos, la modalidad prestacional compromete a la entidad aseguradora a organizar, coordinar y garantizar la provisión directa de servicios médicos, sanatoriales o farmacéuticos a través de una red de prestadores. Desde el punto de vista regulatorio, esto exige alinear el diseño contractual, la suficiencia de primas y los sistemas de auditoría médica con los estándares del Reglamento General de la Actividad Aseguradora (RGAA), transformando a la aseguradora en un articulador activo de servicios de salud que debe responder tanto ante el asegurado como ante el organismo de control por la calidad y continuidad prestacional.
+
+-----------------------------------------------------------------------
+2) FÓRMULA / COMPONENTES / MECÁNICA
+(Desglose de cálculo, ecuación actuarial, componentes o mecánica operativa)
+-----------------------------------------------------------------------
+La sustentabilidad técnica de un producto de salud bajo modalidad prestacional se fundamenta en la suficiencia de la prima pura de riesgo, la cual se modela considerando la frecuencia esperada de utilización de prácticas médicas y el costo medio prestacional indexado por la inflación sectorial. La ecuación básica de tarificación técnica se expresa como:
+
+Prima Pura = Sumatoria desde k=1 hasta n de (F_k * C_k) / (1 + i)^t
+
+Donde F_k representa la frecuencia estimada de uso de la prestación k por exposición, C_k es el costo promedio estipulado en el nomenclador de la red prestacional para dicha práctica, y el denominador contempla la actualización financiera y el diferimiento temporal. A este componente se le adicionan los gastos de administración, comercialización y el margen de solvencia exigido por capitales mínimos. Operativamente, el circuito exige la interacción sincrónica entre el motor de suscripción, los sistemas de validación online de credenciales, la auditoría médica concurrente y los nodos de liquidación de honorarios a prestadores.
+
+-----------------------------------------------------------------------
+3) APLICABILIDAD POR RAMO / CONTEXTO
+-----------------------------------------------------------------------
+Este marco normativo impacta de manera directa sobre los seguros de Salud y complementariamente en ciertos portfolios de Accidentes Personales con coberturas médico-farmacéuticas complejas. En el ramo de Salud Individual y Colectivo, la exigencia de coordinar redes prestacionales obliga a tu equipo técnico a rediseñar los acuerdos de nivel de servicio (SLA) con clínicas, centros de diagnóstico y profesionales médicos. A diferencia del ramo de Retiro o Vida Tradicional -centrados fuertemente en el riesgo financiero o demográfico de largo plazo-, la salud prestacional enfrenta una alta rotación de costos estacionales, variaciones inflacionarias médicas desvinculadas del índice general de precios y una exposición directa a la litigiosidad derivada de demoras o negativas en la autorización de prácticas de alta complejidad.
+
+-----------------------------------------------------------------------
+4) EJemplo NUMÉRICO O CASO CONCRETO
+-----------------------------------------------------------------------
+Imaginá que tu gerencia lanza un plan masivo de salud prestacional corporativo para un universo inicial de 10.000 asegurados. El estudio actuarial determina una frecuencia anual esperada (F_k) de 1,5 consultas ambulatorias por cápita y un costo promedio por consulta (C_k) de $20.000 pesos argentinos al inicio del período. 
+
+La prima pura anual esperada por cápita para este módulo es de:
+1,5 * $20.000 = $30.000 pesos.
+
+Si la proyección de desvíos inflacionarios del sector médico contempla un incremento mensual acumulativo del 2%, el costo medio al sexto mes se ajusta dinámicamente. Si el equipo no contempla este desvío en las notas técnicas presentadas ante la SSN y la red de prestadores actualiza sus aranceles, la siniestralidad técnica superará la prima recaudada, erosionando el margen de solvencia y obligando a la entidad a realizar recomposiciones de capital o ajustes de tarifa que requieren validación regulatoria previa.
+
+-----------------------------------------------------------------------
+5) APLICACIÓN PRÁCTICA PARA UN LÍDER DE EQUIPO
+-----------------------------------------------------------------------
+Como jefe de área o gerente en seguros de personas, tu rol exige traducir la normativa de la SSN en rutinas operativas diarias y controles cruzados dentro de tu equipo:
+- Auditoría de procesos: Asegurate de que los circuitos de autorización de prestaciones posean trazabilidad digital inalterable para responder en tiempo y forma ante requerimientos o reclamos canalizados por el organismo de control.
+- Calibración de reservas: Verificá junto al área actuarial que las reservas por siniestros pendientes (IBNR e IBNER) consideren el rezago habitual en la facturación de los prestadores médicos, evitando subestimar el pasivo técnico.
+- Interacción con tu superior directo: Elevá reportes periódicos de desvíos entre la siniestralidad proyectada en las notas técnicas y la real, proponiendo ajustes de suscripción antes de comprometer la estabilidad financiera de la cartera.
+
+-----------------------------------------------------------------------
+6) ERRORES COMUNES O PUNTOS CIEGOS
+-----------------------------------------------------------------------
+- Confundir esquemas: Tratar un seguro de salud prestacional bajo las reglas de un seguro indemnizatorio clásico, omitiendo la gestión activa de la red de prestadores y los controles de auditoría médica concurrente.
+- Desfasaje técnico-regulatorio: Comercializar planes cuyas condiciones contractuales difieran de los lineamientos aprobados o cuyas notas técnicas carezcan del rigor exigido por el RGAA, exponiendo a la entidad a sanciones severas.
+- Ignorar el riesgo prestacional cautivo: No evaluar la capacidad operativa de la red médica ante picos de demanda estacional (por ejemplo, campañas de invierno), lo que genera incumplimientos contractuales frente a los asegurados.
+
+-----------------------------------------------------------------------
+7) EN UNA LÍNEA
+-----------------------------------------------------------------------
+La gestión eficaz de los seguros de salud bajo modalidad prestacional exige sintonizar el rigor técnico actuarial con una operación coordinada y transparente frente a los lineamientos de la SSN.
+
+-----------------------------------------------------------------------
+FUENTES DE REFERENCIA
+- Ley Nº 20.091 de Entidades de Seguros y su Control.
+- Reglamento General de la Actividad Aseguradora (RGAA), t.o. Resolución SSN y normativas complementarias sobre seguros de salud prestacionales.
+- Circulares e informes estadísticos de la Superintendencia de Seguros de la Nación (SSN).
