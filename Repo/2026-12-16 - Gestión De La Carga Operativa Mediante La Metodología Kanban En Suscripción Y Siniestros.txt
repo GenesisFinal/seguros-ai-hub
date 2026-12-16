@@ -1,0 +1,54 @@
+GESTIÓN DE LA CARGA OPERATIVA MEDIANTE LA METODOLOGÍA KANBAN EN SUSCRIPCIÓN Y SINIESTROS
+
+Fecha: 2026-12-16 | Área: Gestión y liderazgo operativo | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+La gestión de la carga operativa en una gerencia de seguros de personas y retiro exige equilibrar el volumen de transacciones entrantes con la capacidad real de procesamiento del equipo técnico. La metodología Kanban, originada en los entornos de manufactura esbelta, se adapta con precisión al trabajo de conocimiento que caracteriza a la suscripción de riesgos de vida y la liquidación de siniestros de salud o accidentes personales. A diferencia de un enfoque tradicional basado en la acumulación de expedientes en bandejas de entrada estáticas, Kanban visualiza el flujo de trabajo en un tablero continuo, impone límites explícitos al trabajo en proceso y expone de inmediato los cuellos de botella operativos que retrasan la emisión de pólizas o el pago de prestaciones bajo la Ley 17.418. Como líder de equipo, implementar este marco te permite regular el estrés operativo, estabilizar los tiempos de ciclo y garantizar que tu dotación no colapse ante picos de demanda estacional o campañas comerciales masivas.
+
+-----------------------------------------------------------------------
+
+2) FÓRMULA / COMPONENTES / MECÁNICA
+La operatividad de un tablero Kanban se rige por métricas de flujo y ecuaciones de rendimiento que transforman la intuición gerencial en control cuantitativo. Los componentes fundamentales son: las columnas de estado operativo, el límite de trabajo en proceso (WIP, por sus siglas en inglés), el tiempo de ciclo y el rendimiento o throughput. La relación entre estas variables se sustenta en la Ley de Little, un principio de teoría de colas que se expresa como: 
+Tiempo de Ciclo = Trabajo en Proceso / Rendimiento (WIP / Throughput).
+Para aplicar esta mecánica en tu gerencia, cada etapa del proceso (por ejemplo: recepción de propuesta, análisis médico de suscripción, cotización, auditoría médica de siniestro y emisión de pago) cuenta con un límite estricto de expedientes simultáneos. Si el WIP supera el límite establecido, el sistema bloquea la entrada de nuevas tareas hasta que el cuello de botella sea destrabado por el equipo, priorizando la finalización de los casos ya iniciados por sobre la apertura constante de nuevos frentes.
+
+-----------------------------------------------------------------------
+
+3) APLICABILIDAD POR RAMO / CONTEXTO
+En el ramo de Vida Individual y Colectivo, Kanban optimiza el circuito de suscripción médica y no médica, reduciendo los tiempos de emisión y evitando la caída de cotizaciones por demoras operativas. En el ramo de Retiro, facilita el seguimiento de transferencias de fondos y rescates, donde los plazos normativos exigen una agilidad extrema para cumplir con las expectativas del asegurado. En Accidentes Personales y Salud, la metodología se despliega con fuerza en el área de liquidación de siniestros, permitiendo segmentar el flujo entre casos de baja complejidad (aptos para automatización o procesamiento rápido) y siniestros complejos o de larga cola que requieren auditoría legal o médica especializada, evitando que los casos complejos paralicen la operatoria diaria.
+
+-----------------------------------------------------------------------
+
+4) EJemplo numérico o CASO CONCRETO
+Imaginá que tu sector de siniestros de Salud y Accidentes Personales procesa habitualmente un promedio de 20 expedientes diarios (Rendimiento o Throughput = 20 casos/día). Debido a una deficiente gestión anterior y a la acumulación de trámites, el equipo mantenía un Trabajo en Proceso (WIP) de 100 expedientes abiertos de manera simultánea en distintas bandejas. Aplicando la Ley de Little:
+Tiempo de Ciclo = 100 expedientes / 20 expedientes por día = 5 días de demora promedio por siniestro.
+Como líder, decidís implementar límites estrictos de WIP, reduciendo el stock simultáneo a 40 expedientes en total para obligar al equipo a destrabar y finalizar casos antes de tomar nuevos. Al bajar el WIP a 40 expedientes, y asumiendo que el rendimiento se mantiene o mejora por la reducción de la fatiga por cambio de contexto (context switching), el nuevo tiempo de ciclo se calcula como:
+Tiempo de Ciclo = 40 expedientes / 20 expedientes por día = 2 días de demora promedio.
+De este modo, lográs reducir a más de la mitad el tiempo de respuesta al asegurado, mejorando de forma directa los indicadores de calidad de servicio y reduciendo el riesgo de reclumos ante el Servicio de Atención al Asegurado.
+
+-----------------------------------------------------------------------
+
+5) APLICACIÓN PRÁCTICA PARA UN LÍDER DE EQUIPO
+Para llevar esta teoría al terreno operativo de tu gerencia, implementá las siguientes acciones directas:
+- Mapeá el flujo real de tu sector: reunite con tus analistas senior y documentá cada subetapa por la que pasa un riesgo de vida o un siniestro desde que ingresa hasta que se archiva o paga.
+- Definí los límites WIP por columna: establecé un tope numérico de expedientes que cada analista o subsector puede tener en su poder de manera simultánea. Ningún colaborador puede tomar un caso nuevo si su columna superó el límite.
+- Conducite con reuniones diarias de pie (stand-up) de diez minutos frente al tablero: focalizá la conversación exclusivamente en los expedientes bloqueados (por falta de historia clínica, dictamen legal o auditoría) y asigná responsables inmediatos para destrabarlos.
+- Reportá a tu superior directo usando métricas de tiempo de ciclo y throughput en lugar de volúmenes acumulados, demostrando la predictibilidad y estabilidad del servicio.
+
+-----------------------------------------------------------------------
+
+6) ERRORES COMUNES O PUNTOS CIEGOS
+Uno de los errores más frecuentes al implementar Kanban en seguros es utilizar el tablero únicamente como una pizarra de adorno sin hacer cumplir los límites de WIP, permitiendo que los analistas sigan acumulando expedientes de manera indefinida. Otro punto ciego habitual es no diferenciar la complejidad de los casos, mezclando en la misma columna pólizas masivas simples con estructuras de coaseguros o grandes riesgos corporativos que distorsionan las métricas de tiempo de ciclo. Asimismo, evitar revisar los bloqueos operativos diarios transforma al tablero en un registro histórico pasivo en lugar de una herramienta activa de gestión de la capacidad.
+
+-----------------------------------------------------------------------
+
+7) EN UNA LÍNEA
+Limitar el trabajo en proceso mediante un tablero Kanban transforma el caos operativo de las bandejas de entrada en un flujo predecible, ágil y centrado en la finalización de los compromisos con el asegurado.
+
+-----------------------------------------------------------------------
+FUENTES DE REFERENCIA
+- Ley N 17.418 de Contrato de Seguros.
+- Anderson, D. J. (2010). Kanban: Successful Evolutionary Change for Your Technology Business. Blue Hole Press.
+- Principios de Gestión de Operaciones y Teoría de Colas aplicadas a Servicios Financieros.
