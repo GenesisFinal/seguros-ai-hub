@@ -1,0 +1,57 @@
+GESTIÓN DE LA DEUDA TÉCNICA OPERATIVA EN GERENCIAS DE SEGUROS DE PERSONAS
+
+Fecha: 2026-12-23 | Área: Gestión y liderazgo operativo | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+La deuda técnica operativa en una gerencia de seguros de personas representa el costo implícito y acumulado de priorizar soluciones rápidas, parches manuales o procesos subóptimos en la suscripción, emisión, gestión de siniestros o administración de carteras (Vida, Retiro, Accidentes Personales y Salud), en detrimento de arquitecturas de procesos limpias, automatizadas y sostenibles. Al igual que la deuda financiera, este concepto genera un interés compuesto: cada atajo operativo no resuelto incrementa el tiempo de ciclo, eleva la tasa de error humano, degrada la experiencia del asegurado y consume valiosas horas del equipo técnico en tareas reactivas. Gestionar esta deuda implica auditar los procesos heredados, cuantificar su impacto en los costos operativos y presupuestar explícitamente ciclos de refactorización de procesos y sistemas para devolver agilidad y robustez a la gerencia.
+
+-----------------------------------------------------------------------
+
+2) FÓRMULA / COMPONENTES / MECÁNICA
+Para medir y gestionar la deuda técnica operativa, se descompone su impacto en tres dimensiones críticas dentro de la gerencia:
+Costo de Acumulación Operativa (CAO) = Tiempo extra de procesamiento + Costo de corrección de errores (reprocesos).
+Costo de Oportunidad (CO) = Margen de contribución perdido por demoras en la emisión de nuevos productos o demora en la liquidación de siniestros complejos.
+Esfuerzo de Refactorización (ER) = Horas-hombre requeridas para rediseñar el flujo, parametrizar nuevas reglas en los motores core (como la automatización de tarificación bajo pautas de la Superintendencia de Seguros de la Nación) y capacitar al equipo.
+La ecuación de decisión para priorizar la liquidación de deuda técnica se expresa como:
+Valor Neto de Intervención (VNI) = (CAO anualizado + CO evitado) - Costo de Implementación de la Refactorización. Si el VNI es positivo, la gerencia debe asignar capacidad operativa inmediata a resolver el pasivo técnico antes de incorporar nuevas complejidades de producto.
+
+-----------------------------------------------------------------------
+
+3) APLICABILIDAD POR RAMO / CONTEXTO
+En Seguros de Vida y Retiro, la deuda técnica suele concentrarse en la administración de reservas a largo plazo y cálculos actuariales en planillas de cálculo descentralizadas (Excel heredados), aumentando el riesgo operacional frente a auditorías bajo normativas de solvencia. En Accidentes Personales y Salud, el pasivo se manifiesta en la alta dependencia de validaciones manuales de preexistencias y baremos de incapacidad, lo que enlentece el straight-through processing (STP) y deteriora indicadores clave como el ratio combinando. En todos los casos, los equipos de operaciones y suscripción sufren cuellos de botella que limitan la capacidad de respuesta ante cambios en las tasas técnicas o regulaciones de la SSN.
+
+-----------------------------------------------------------------------
+
+4) EJEMPLO NUMÉRICO O CASO CONCRETO
+Imaginá una gerencia de operaciones en una aseguradora de personas que procesa 10.000 altas mensuales de Accidentes Personales. Debido a una integración incompleta con el canal digital, el 20 por ciento de las altas (2.000 trámites) requiere validación manual por inconsistencias en los datos declarados. Cada validación demanda 15 minutos de un analista senior cuyo costo hora es de 10.000 unidades monetarias. 
+Costo mensual por reproceso = 2.000 trámites x 0,25 horas x 10.000 = 5.000.000 unidades monetarias mensuales (60 millones anuales solo en fricción operativa). 
+Si el proyecto de refactorización de la interfaz y automatización de reglas de validación requiere una inversión equivalente a 25 millones de unidades monetarias, el VNI del primer año asciende a 35 millones netos de ahorro, justificando plenamente la intervención técnica y liberando capacidad analítica para tareas de suscripción compleja.
+
+-----------------------------------------------------------------------
+
+5) APLICACIÓN PRÁCTICA PARA UN LÍder DE EQUIPO
+Como líder de área, debés establecer las siguientes prácticas operativas:
+- Creación de un Backlog Técnico Operativo: Separar los requerimientos comerciales de los proyectos de mejora estructural de procesos, visibilizando ante tu superior directo qué porcentaje de la capacidad del equipo se consume debido a sistemas heredados o circuitos manuales.
+- Asignación de Cuotas de Capacidad: Destinar de forma sistemática entre un 15 y un 20 por ciento de la capacidad operativa y de sistemas de tu equipo en cada sprint o ciclo mensual a la reducción de deuda técnica.
+- Monitoreo de KPIs de Fricción: Rastrear mensualmente el ratio de reprocesos, el tiempo medio de resolución de siniestros complejos y el volumen de excepciones manuales en la suscripción.
+- Establecer Defensas de Entrada: No permitir el lanzamiento de nuevos productos o endosos masivos si estos introducen lógica manual adicional sin un plan documentado de automatización a corto plazo.
+
+-----------------------------------------------------------------------
+
+6) ERRORES COMUNES O PUNTOS CIEGOS
+- Tratar la deuda técnica como un problema exclusivo de tecnología: La deuda operativa es un problema de gestión de procesos y negocio; si el suscriptor o el liquidador diseñan circuitos informales en planillas propias, están generando deuda técnica que el departamento de sistemas no siempre visibiliza.
+- Esperar a que el sistema colapse: Postergar la refactorización bajo la premisa de que el proceso actual "funciona aunque sea lento" genera un desgaste prematuro y frustración (burnout) en los colaboradores más calificados del equipo.
+- Falta de medición del costo oculto: No cuantificar las horas perdidas en corrección de errores impide justificar presupuestariamente los proyectos de mejora ante la gerencia general o el directorio.
+
+-----------------------------------------------------------------------
+
+7) EN UNA LÍNEA
+Ignorar la deuda técnica operativa convierte cada proceso futuro en un rescate más costoso y desgastante para tu equipo.
+
+-----------------------------------------------------------------------
+FUENTES DE REFERENCIA
+- Ley 20.091 de Entidades de Seguros y su Control.
+- Guías de gestión operativa y control interno bajo lineamientos de la Superintendencia de Seguros de la Nación (SSN).
+- Rejda, George E. & McNamara, Michael J. Principles of Risk Management and Insurance.
