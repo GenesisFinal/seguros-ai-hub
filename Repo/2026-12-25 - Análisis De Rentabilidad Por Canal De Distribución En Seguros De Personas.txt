@@ -1,0 +1,90 @@
+ANÁLISIS DE RENTABILIDAD POR CANAL DE DISTRIBUCIÓN EN SEGUROS DE PERSONAS
+
+Fecha: 2026-12-25 | Área: Administración de empresas | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+
+El análisis de rentabilidad por canal de distribución es una herramienta fundamental de administración financiera y comercial dentro de una gerencia de seguros de personas y retiro. Consiste en desagregar los ingresos netos, los costos operativos directos e indirectos, la siniestralidad y los gastos de adquisición asociados a cada vía mediante la cual se comercializa la cartera -tales como productores asesores independientes, canales masivos, redes de agentes propios, bancaseguros o canales digitales directos-. En un mercado altamente competitivo, evaluar el margen de contribución por canal permite a tu equipo identificar qué estructuras de comercialización generan valor económico real y cuáles erosionan el capital de la entidad, optimizando la asignación de recursos y orientando la estrategia de suscripción y retención hacia los segmentos más eficientes.
+
+-----------------------------------------------------------------------
+
+2) FÓRMULA / COMPONENTES / MECÁNICA
+
+Para calcular la rentabilidad neta de un canal de distribución específico, se parte de las primas emitidas y se deducen los componentes técnicos y operativos asignados mediante modelos de costeo basados en actividades (ABC). La expresión matemática general del resultado del canal se define como:
+
+Resultado Neto del Canal = Primas Emitidas Netas de Reaseguro (PEN) + Resultado Financiero Allocado - Siniestros Devengados - Comisiones y Gastos de Adquisición - Gastos de Administración y Operativos Asignados
+
+A partir de este resultado, se obtiene el Ratio de Rentabilidad del Canal (RRC):
+
+RRC = (Resultado Neto del Canal / Primas Emitidas Netas de Reaseguro) * 100
+
+Los componentes críticos de esta mecánica comprenden:
+- Primas Emitidas Netas: Volumen de negocio retenido tras la aplicación del esquema de reaseguro vigente.
+- Costos de Adquisición: Comisiones iniciales y de renovación, bonificaciones por cumplimiento de metas y gastos de estructura comercial directa.
+- Gastos Operativos Asignados: Costos de soporte administrativo, emisión, atención de siniestros y cobranzas prorrateados según el consumo real de recursos operativos del canal.
+- Resultado Financiero: Retorno generado por la inversión de las reservas técnicas y el capital de trabajo atribuible a la rotación de fondos del ramo y canal en cuestión.
+
+-----------------------------------------------------------------------
+
+3) APLICABILIDAD POR RAMO / CONTEXTO
+
+La rentabilidad por canal impacta de manera diferencial según el ramo operado dentro de la gerencia:
+- Seguros de Vida (Individual y Colectivo): Los canales masivos y bancaseguros suelen mostrar altos volúmenes de emisión con primas unitarias bajas, pero enfrentan mayores tasas de caducidad (lapses) y costos de rescate iniciales elevados, lo que exige un análisis preciso del período de recuperación del costo de adquisición (payback period). Los productores asesores, en cambio, tienden a sostener carteras con menor siniestralidad y mayor persistencia, justificando comisiones más altas.
+- Seguros de Retiro: Al tratarse de productos de largo plazo con fuerte componente financiero, la bancaseguros y los asesores especializados dominan la distribución. Aquí, la rentabilidad depende críticamente del margen entre la tasa técnica cedida al asegurado y el rendimiento de la cartera de inversiones gestionada, descontando las comisiones de entrada y administración.
+- Accidentes Personales y Salud: Canales digitales y de consumo masivo operan con alta transaccionalidad y requieren una gestión automatizada estricta para evitar que los costos operativos de emisión masiva destruyan el margen técnico.
+
+-----------------------------------------------------------------------
+
+4) EJEMPLO NUMÉRICO O CASO CONCRETO
+
+Considerá una cartera de seguros de vida compuesta por dos canales evaluados durante un ejercicio anual en una aseguradora regulada por la Superintendencia de Seguros de la Nación (SSN):
+
+- Canal A (Productores Asesores Independientes):
+  - Primas Emitidas Netas (PEN): 100.000.000 pesos
+  - Siniestros Devengados: 45.000.000 pesos
+  - Comisiones y Adquisición (25%): 25.000.000 pesos
+  - Gastos Operativos Asignados (15%): 15.000.000 pesos
+  - Resultado Financiero Atribuible: 8.000.000 pesos
+  - Resultado Neto del Canal A = 100.000.000 - 45.000.000 - 25.000.000 - 15.000.000 + 8.000.000 = 23.000.000 pesos (RRC: 23,0%)
+
+- Canal B (Acuerdo de Bancaseguros Masivo):
+  - Primas Emitidas Netas (PEN): 150.000.000 pesos
+  - Siniestros Devengados: 60.000.000 pesos
+  - Comisiones y Adquisición (35%): 52.500.000 pesos
+  - Gastos Operativos Asignados (10%): 15.000.000 pesos
+  - Resultado Financiero Atribuible: 10.000.000 pesos
+  - Resultado Neto del Canal B = 150.000.000 - 60.000.000 - 52.500.000 - 15.000.000 + 10.000.000 = 32.500.000 pesos (RRC: 21,6%)
+
+Aunque el Canal B aporta mayor volumen nominal y facturación bruta, el Canal A exhibe una tasa de rentabilidad porcentual superior debido a una estructura de comisiones más equilibrada y una menor tasa de cancelación anticipada, demostrando que el volumen no siempre compensa los costos de adquisición elevados.
+
+-----------------------------------------------------------------------
+
+5) APLICACIÓN PRÁCTICA PARA UN LÍDER DE EQUIPO
+
+Como responsable de área en seguros de personas, tenés que implementar las siguientes acciones de gestión con tu equipo técnico y comercial:
+- Establecer un tablero de control mensual que cruce la siniestralidad y la persistencia de la cartera directamente con el canal de origen, evitando analizar los resultados de forma global o agregada.
+- Revisar junto al área financiera los criterios de imputación de costos indirectos para asegurar que cada canal absorba equitativamente el soporte operativo que demanda.
+- Utilizar estos indicadores en las negociaciones de comisiones y bonificaciones con los organizadores y brokers, vinculando los incentivos económicos al comportamiento real de la siniestralidad y la permanencia de los asegurados.
+
+-----------------------------------------------------------------------
+
+6) ERRORES COMUNES O PUNTOS CIEGOS
+
+- Confundir volumen de ventas con rentabilidad neta, priorizando la colocación masiva de pólizas sin medir el impacto de los costos de adquisición diferidos y la tasa de rescate temprana.
+- Ignorar el costo del capital y el resultado financiero en la ecuación del canal, subestimando cómo la velocidad de cobranza y la rotación de fondos afectan el margen final.
+- Distribuir los gastos administrativos generales de forma lineal o arbitraria entre canales en lugar de aplicar metodologías de costeo basadas en el consumo real de procesos operativos.
+
+-----------------------------------------------------------------------
+
+7) EN UNA LÍNEA
+
+Analizar la rentabilidad por canal de distribución permite transformar el volumen comercial en valor económico sostenible, optimizando comisiones y recursos operativos en la gerencia.
+
+-----------------------------------------------------------------------
+
+FUENTES DE REFERENCIA
+- Ley Nacional de Seguros 17.418 y su marco regulatorio complementario emitido por la Superintendencia de Seguros de la Nación (SSN).
+- Rejda, G. E., & McNamara, M. (Principles of Risk Management and Insurance): Fundamentos de gestión financiera y análisis de costos en entidades aseguradoras.
+- Normas internacionales de contabilidad e información financiera aplicables a contratos de seguro (IFRS 17 / NIIF 17): Criterios de asignación de flujos de caja y rentabilidad por portafolios.
