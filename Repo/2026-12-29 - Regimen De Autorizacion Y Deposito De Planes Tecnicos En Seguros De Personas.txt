@@ -1,0 +1,59 @@
+REGIMEN DE AUTORIZACION Y DEPOSITO DE PLANES TECNICOS EN SEGUROS DE PERSONAS
+
+Fecha: 2026-12-29 | Área: Regulación argentina | Lectura estimada: 12 minutos
+
+-----------------------------------------------------------------------
+
+1) CONCEPTO
+El régimen de autorización y depósito de planes técnicos en la Superintendencia de Seguros de la Nación (SSN) constituye el pilar normativo que regula la creación, presentación y comercialización de los productos de seguros de personas (Vida, Accidentes Personales, Salud y Retiro) en el mercado argentino. Históricamente estructurado bajo un modelo de aprobación previa y taxativa de carácter particular, el sistema evolucionó hacia esquemas de simplificación y despapelización, destacándose la incorporación del Sistema de Depósito de Planes mediante las Resoluciones SSN N 197/2024 y N 392/2024, complementadas por adecuaciones posteriores sobre notas técnicas y políticas de suscripción. Para tu gerencia, comprender este marco implica equilibrar la velocidad de llegada al mercado con el cumplimiento estricto de las bases técnico-actuariales y legales exigidas por el organismo de control, evitando observaciones que paralicen la comercialización de nuevas carteras.
+
+-----------------------------------------------------------------------
+
+2) FÓRMULA / COMPONENTES / MECÁNICA
+La mecánica regulatoria exige que todo plan de seguro de personas se sustente en un expediente digital gestionado a través de la plataforma Trámites a Distancia (TAD). Sus componentes obligatorios se dividen en tres grandes pilares documentales:
+a) Elementos Contractuales y Legales: Condiciones generales, cláusulas adicionales, solicitud de seguro, formularios de declaración jurada de salud y opinión legal suscripta por profesional competente.
+b) Elementos Actuariales y Técnicos: Bases técnicas, notas explicativas de tarificación, composición de la prima pura, recargos de seguridad, gastos de adquisición, administración y cobranza, tablas de mortalidad o morbilidad utilizadas, y régimen de reservas matemáticas.
+c) Política de Suscripción y Retención: Definición de los límites de retención propia por riesgo, pautas de aceptación de riesgos agravados y esquemas de reaseguro aplicables.
+Matemáticamente, la nota técnica debe demostrar el equilibrio financiero de la ecuación de valor presente:
+E(V_t) = Sumatoria [ P_ra * v^t * _t p_x ] - Sumatoria [ Cap_t * v^t * q_{x+t-1} ] >= 0
+Donde cada componente de prima comercial y pasivo técnico debe ajustarse rigurosamente a las tasas de interés técnicas máximas autorizadas por la SSN.
+
+-----------------------------------------------------------------------
+
+3) APLICABILIDAD POR RAMO / CONTEXTO
+El impacto de la regulación de planes varía según el ramo de personas administrado por tu equipo:
+- Seguros de Vida (Individual y Colectivo): Requieren una sólida validación actuarial de las reservas matemáticas (prospectivas o retrospectivas) y la estricta observancia de los plazos de incontestabilidad y manejo de valores rescates.
+- Seguros de Retiro: Poseen el nivel de escrutinio técnico más elevado debido al diferimiento y la acumulación de fondos, exigiendo la demostración de la suficiencia de activos afectos y la consistencia de las tasas de retorno garantizadas frente al régimen de inversiones.
+- Accidentes Personales y Salud: Su enfoque se centra en la claridad de los baremos de incapacidad, los plazos de carencia, las exclusiones de cobertura y, en el caso de la salud prestacional, la garantía de continuidad asistencial bajo las normativas recientes de la SSN.
+
+-----------------------------------------------------------------------
+
+4) EJEMPLO NUMÉRICO O CASO CONCRETO
+Imaginá que tu equipo técnico diseña un nuevo producto de Vida Entera con capital asegurado ajustable y decide canalizarlo mediante el esquema normativo vigente. El departamento actuarial confecciona la Nota Técnica estableciendo una tasa técnica de interés del 4% anual y una estructura de gastos de adquisición del 20% de la prima comercial durante el primer año. Al realizar la presentación en la plataforma TAD bajo los lineamientos del Anexo del punto 23.2 del Reglamento General de la Actividad Aseguradora (RGAA), la SSN audita que las tablas de mortalidad empleadas correspondan a las oficialmente reconocidas por el organismo. Si la nota técnica omitiera discriminar explícitamente la política de retención de riesgos o utilizara una hipótesis financiera desalineada con el régimen de inversiones, la gerencia técnica de la SSN emitirá una providencia observatoria mediante el Sistema Único de Notificaciones (SUN), paralizando el lanzamiento comercial hasta la rectificación integral del expediente.
+
+-----------------------------------------------------------------------
+
+5) APLICACIÓN PRÁCTICA PARA UN LÍder DE EQUIPO
+Como líder de una gerencia técnica, tu rol exige supervisar un control de calidad riguroso antes de cada presentación regulatoria. Implementá las siguientes acciones de gestión:
+- Establecé una matriz de doble chequeo operativo entre el área actuarial y el área legal para asegurar que las condiciones contractuales guarden absoluta coherencia con las bases técnicas depositadas.
+- Monitoreá los KPIs de tiempo de aprobación o de observaciones en TAD para identificar cuellos de botella internos en la formulación de notas técnicas.
+- Mantené capacitado a tu staff respecto de las últimas modificaciones al RGAA dictadas por la SSN, garantizando que ninguna cláusula nueva vulnere los derechos del consumidor de seguros consagrados en la normativa concurrente.
+
+-----------------------------------------------------------------------
+
+6) ERRORES COMUNES O PUNTOS CIEGOS
+- Inconsistencia entre notas técnicas y contratos: Presentar cláusulas de exclusión o rescate en el texto de póliza que no fueron contempladas ni tasadas económicamente en las bases actuariales.
+- Omisión de la política de reaseguro: No adjuntar el aval o la constancia de colocación de reaseguro exigida para coberturas de alta acumulación de capitales en vida.
+- Confusión de regímenes: Intentar comercializar planes bajo modalidades de depósito cuando la normativa exige una autorización particular previa debido a la complejidad de las garantías financieras involucradas.
+
+-----------------------------------------------------------------------
+
+7) EN UNA LÍNEA
+La gestión rigurosa de los planes técnicos ante la SSN asegura la solvencia de la cartera de personas y blindaje operativo frente a observaciones regulatorias.
+
+-----------------------------------------------------------------------
+
+FUENTES DE REFERENCIA
+- Ley N 20.091 de Entidades de Seguros y su Control.
+- Reglamento General de la Actividad Aseguradora (RGAA - t.o. Resolución SSN N 38.708 y sus modificatorias, incluyendo Resoluciones SSN sobre Depósito de Planes y Notas Técnicas).
+- Resoluciones SSN sobre lineamientos contractuales y técnicos aplicables a seguros de personas, vida, retiro y salud.
